@@ -1,0 +1,14 @@
+.contact-section {
+  min-height: 80vh;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 30px;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}

@@ -1,0 +1,25 @@
+.about-section {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 80px 20px;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-container h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.about-container p {
+  max-width: 850px;
+  margin: auto;
+  color: #555;
+  line-height: 1.8;
+  font-size: 16px;
+}
